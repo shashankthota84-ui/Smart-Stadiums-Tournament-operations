@@ -11,13 +11,13 @@ const StadiumMap = () => {
 
   const facilities = [
     { id: "f-1", name: "VIP Parking Lot Alpha", category: "Parking", status: "90% Occupied", security: "Secure", details: "Reserved for premium passholders. Located next to South Entrance. Active valet service.", contacts: "Ext 401" },
-    { id: "f-2", name: "Gate B General Parking", category: "Parking", status: "81% Occupied", security: "High Flow", details: "General admittance parking. Dynamic signage guiding vehicles to empty rows.", contacts: "Ext 402" },
-    { id: "f-3", name: "East Concourse Food Court", category: "Food Court", status: "Peak Congestion", security: "Normal", details: "Features 12 vendor outlets. Peak queuing currently at Arena Burgers. 8 mins avg wait.", contacts: "Ext 510" },
-    { id: "f-4", name: "West Concourse Pizza Hub", category: "Food Court", status: "Low Wait", security: "Normal", details: "Direct access to local vendors. Fast lane ordering active via SmartArena App.", contacts: "Ext 511" },
-    { id: "f-5", name: "Medical Response Centre A", category: "Medical Center", status: "Ready", security: "Secure", details: "Equipped with life support systems and trauma specialists. Ground floor Sector 2.", contacts: "Ext 911" },
-    { id: "f-6", name: "VIP Lounge Restrooms", category: "Restroom", status: "Optimal", security: "Clean Status OK", details: "Maintained every 20 minutes. Sanitization scores monitored by automated air quality sensors.", contacts: "Ext 105" },
+    { id: "f-2", name: "East Concourse Food Court", category: "Food Court", status: "Peak Congestion", security: "Normal", details: "Features 12 vendor outlets. Peak queuing currently at Arena Burgers. 8 mins avg wait.", contacts: "Ext 510" },
+    { id: "f-3", name: "Medical Response Centre A", category: "Medical Center", status: "Ready", security: "Secure", details: "Equipped with life support systems and trauma specialists. Ground floor Sector 2.", contacts: "Ext 911" },
+    { id: "f-4", name: "VIP Lounge Restrooms", category: "Restroom", status: "Optimal", security: "Clean Status OK", details: "Maintained every 20 minutes. Sanitization scores monitored by automated air quality sensors.", contacts: "Ext 105" },
+    { id: "f-5", name: "VIP Lounge Suites", category: "VIP Areas", status: "92% Occupied", security: "High Security", details: "Exclusive hospitality lounge. Requires VIP credential verification.", contacts: "Ext 220" },
+    { id: "f-6", name: "Emergency Exit North Sector", category: "Emergency Exit", status: "Clear Passage", security: "Monitored", details: "Tested automatic lock release systems. Maintained clear fire hazard corridors.", contacts: "N/A" },
     { id: "f-7", name: "Security Control Room Main", category: "Security Room", status: "Active Control", security: "Maximum Secure", details: "Nerve center of SmartArena AI. Manages all CCTV telemetry feeds and alert overrides.", contacts: "Ext 100" },
-    { id: "f-8", name: "Emergency Exit North Sector", category: "Emergency Exit", status: "Clear Passage", security: "Monitored", details: "Tested automatic lock release systems. Maintained clear fire hazard corridors.", contacts: "N/A" }
+    { id: "f-8", name: "Gate A Entry Scanner Plaza", category: "Gates", status: "Optimal Flow", security: "Monitored", details: "Main entrance gate equipped with smart ticketing scanners and metal detectors.", contacts: "Ext 301" }
   ];
 
   return (

@@ -11,10 +11,12 @@ const AIAssistant = () => {
   const chatEndRef = useRef(null);
 
   const suggestions = [
-    { label: 'Seating Cap', query: 'What is the current seating capacity?' },
-    { label: 'Gate B Congestion', query: 'Is Gate B congested?' },
-    { label: 'Match Schedule', query: 'Give me the next match schedule.' },
-    { label: 'Weather Impact', query: 'How is the weather affecting matches?' }
+    { label: 'Seating Assistance', query: 'Help me find my seat.' },
+    { label: 'Parking Space', query: 'Where can I park?' },
+    { label: 'Match Schedule', query: 'What is the match schedule?' },
+    { label: 'Ticket Information', query: 'Show ticket details.' },
+    { label: 'Stadium Navigation', query: 'How do I navigate the venue?' },
+    { label: 'Weather Telemetry', query: 'What is the weather outlook?' }
   ];
 
   useEffect(() => {
@@ -31,26 +33,27 @@ const AIAssistant = () => {
 
     // Simulate AI response
     setTimeout(() => {
-      let aiText = "I'm analyzing that query on our SmartArena telemetry grid. ";
+      let aiText = "Analyzing SmartArena systems. ";
       const cleanText = text.toLowerCase();
 
-      if (cleanText.includes('seat') || cleanText.includes('capacity')) {
-        aiText = "SmartArena Main Dome currently has 58,420 occupied seats out of a 65,000 total capacity (89.8%). VIP suites are at 92% occupancy.";
-      } else if (cleanText.includes('gate b') || cleanText.includes('congest')) {
-        aiText = "Yes, Gate B is experiencing a queue bottleneck with a predicted wait time of 12 minutes. I recommend dispatching traffic coordinators to open Auxiliary Gate B2.";
-      } else if (cleanText.includes('schedule') || cleanText.includes('match') || cleanText.includes('next')) {
-        aiText = "The next match is 'Nebula City' vs 'Zenith Rovers' scheduled for 21:00 today at the SmartArena Main Dome.";
+      if (cleanText.includes('seat')) {
+        aiText = "SmartArena seating stands are divided into North, South, East, and West zones. Let me know your ticket block for direct gate routing.";
+      } else if (cleanText.includes('park')) {
+        aiText = "VIP parking is in Lot Alpha. General parking is in Lot Beta, which is currently 81% occupied.";
+      } else if (cleanText.includes('schedule') || cleanText.includes('match')) {
+        aiText = "Ongoing match is Titan FC vs Apex United (74m). Next match is Nebula City vs Zenith Rovers today at 21:00.";
+      } else if (cleanText.includes('ticket')) {
+        aiText = "Smart Passes can be checked at the Ticket Desk. Currently, 2 tickets are scanned and 1 has been blocked for duplicate fraud risk.";
+      } else if (cleanText.includes('navigat') || cleanText.includes('venue')) {
+        aiText = "First-aid bays are in Sector 2, food stalls are in East/West corridors, and the control hub is in Sector 4.";
       } else if (cleanText.includes('weather') || cleanText.includes('rain')) {
-        aiText = "Current conditions are 27°C and partly cloudy. Rain probability is 15%. Wind is light (14 km/h). Safe to keep the retractable roof OPEN.";
-      } else if (cleanText.includes('security') || cleanText.includes('threat')) {
-        aiText = "Overall security threat level is LOW. However, a suspicious bag incident is being investigated in Block 104 Stand by Unit Delta.";
+        aiText = "Current conditions are 27°C and partly cloudy. Rain risk is 15%. Retractable roof remains open.";
       } else {
-        aiText += "SmartArena sensors show normal operations. Let me know if you need specific gate, security, or tournament scheduling details.";
+        aiText += "Normal operational indices recorded. Let me know if you need parking, schedules, or ticketing help.";
       }
-
       setMessages(prev => [...prev, { sender: 'ai', text: aiText }]);
     }, 800);
-  };
+  };;
 
   return (
     <div style={{ position: 'fixed', bottom: '24px', right: '24px', zIndex: 999 }}>
